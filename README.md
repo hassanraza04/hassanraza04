@@ -1,7 +1,7 @@
 <a href="https://hassanraza04.github.io/portfolio/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img alt="Hassan Raza. Data, end to end. Computer Science at NYU, New York." src="assets/banner-light.png" width="100%">
+    <img alt="Hassan Raza. Data pipelines, and the apps on top of them. Computer Science at NYU, New York." src="assets/banner-light.png" width="100%">
   </picture>
 </a>
 
