@@ -1,11 +1,11 @@
 <a href="https://hassanraza04.github.io/portfolio/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img alt="Hassan Raza. Data pipelines, and the apps on top of them. Computer Science at NYU, New York." src="assets/banner-light.png" width="100%">
+    <img alt="Hassan Raza. Computer Science at NYU, New York." src="assets/banner-light.png" width="100%">
   </picture>
 </a>
 
-Most of what I build starts with data nobody trusts yet. I clean it up, reconcile it, and then build the thing people actually use on top of it.
+I'm a Computer Science student at NYU, from Karachi and now in New York.
 
 **Now** · Business Finance Intern at Qlub, and Computer Science at NYU (class of 2028)<br>
 **Before** · Data engineering at Seez, QA at Mercor, and machine learning research at NYU Abu Dhabi's eBRAIN Lab
