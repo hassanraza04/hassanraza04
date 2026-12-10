@@ -31,4 +31,4 @@ Python · SQL · TypeScript · dbt · DuckDB · PostgreSQL · BigQuery · FastAP
 
 ---
 
-[Portfolio](https://hassanraza04.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/hassanraza04/) · [hr2616@nyu.edu](mailto:hr2616@nyu.edu)
+[Portfolio](https://hassanraza04.github.io/portfolio/) · [CV](https://hassanraza04.github.io/portfolio/hassan-raza-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/hassanraza04/) · [hr2616@nyu.edu](mailto:hr2616@nyu.edu)
